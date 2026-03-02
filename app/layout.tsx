@@ -29,10 +29,10 @@ export const metadata: Metadata = {
     description: "Join us in celebrating Mohanad & Mayar's wedding",
     images: [
       {
-        url: "https://mohanad-mayar.digitivaa.com/invitation-design.jpg?v=3",
-        width: 768,
-        height: 1365,
-        alt: "Mohanad & Mayar Wedding Invitation",
+        url: "https://mohanad-mayar.digitivaa.com/preview.webp",
+        width: 1200,
+        height: 630,
+        alt: "Mohanad & Mayar Wedding Celebration",
       },
     ],
   },
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mohanad & Mayar - Wedding Celebration",
     description: "Join us in celebrating Mohanad & Mayar's wedding",
-    images: ["https://mohanad-mayar.digitivaa.com/invitation-design.jpg?v=3"],
+    images: ["https://mohanad-mayar.digitivaa.com/preview.webp"],
   },
   icons: {
     icon: "/invitation-design.jpg?v=3",
@@ -63,19 +63,26 @@ export default function RootLayout({
         <meta property="og:description" content="Join us in celebrating Mohanad & Mayar's wedding" />
         <meta
           property="og:image"
-          content="https://mohanad-mayar.digitivaa.com/invitation-design.jpg?v=3"
+          content="https://mohanad-mayar.digitivaa.com/preview.webp"
         />
-        <meta property="og:image:width" content="768" />
-        <meta property="og:image:height" content="1365" />
-        <meta property="og:image:alt" content="Mohanad & Mayar Wedding Invitation" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Mohanad & Mayar Wedding Celebration" />
         {/* Removed invalid fb:app_id since it's not needed for basic sharing */}
 
         {/* Twitter Card tags */}
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Mohanad & Mayar - Wedding Celebration" />
         <meta name="twitter:description" content="Join us in celebrating Mohanad & Mayar's wedding" />
-        <meta name="twitter:image" content="https://mohanad-mayar.digitivaa.com/invitation-design.jpg?v=3" />
+        <meta name="twitter:image" content="https://mohanad-mayar.digitivaa.com/preview.webp" />
 
+        {/* Preload Preview Image for Social Media & Performance */}
+        <link
+          rel="preload"
+          href="/preview.webp"
+          as="image"
+          type="image/webp"
+        />
         {/* Preload JPG with high priority to eliminate lag on Netlify */}
         <link
           rel="preload"

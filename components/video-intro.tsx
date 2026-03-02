@@ -44,8 +44,7 @@ export default function VideoIntro({ onComplete, onSkip }: VideoIntroProps) {
           onEnded={onComplete}
           preload="auto"
           disablePictureInPicture
-          loop={true}
-          poster="/invitation-design.jpg"
+          loop={false}
         >
         <source src="/engagement-video.mp4" type="video/mp4" />
         Your browser does not support the video tag.
